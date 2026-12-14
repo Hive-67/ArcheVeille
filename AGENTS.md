@@ -1,4 +1,4 @@
-# CLAUDE.md — ArcheVeille
+# AGENTS.md — ArcheVeille
 
 Lis d'abord `regles-communes.md` et `profil.md` du dépôt `Hive-67/LaRuche`, branche `v5`, et suis-les. Ce fichier ne contient que ce qui est propre à ce projet.
 
@@ -9,7 +9,7 @@ Lis d'abord `regles-communes.md` et `profil.md` du dépôt `Hive-67/LaRuche`, br
 - Ce que c'est : le robot de la Veille d'**Arche** (`Hive-67/Arche`, branche `chantier` ; avant le 04/11/2026, produit `outils/arche` de HiveTools). Toutes les 15 minutes, une GitHub Action lance `releve.py`, qui demande à adsb.lol les avions d'affaires en vol, les compte et range le relevé dans `donnees/`. Depuis le 07/11/2026 (demande de Hive), il relève aussi à part les anonymes (programme PIA) et les militaires (`donnees/militaires.json`) ; un militaire n'est jamais compté comme jet privé. La page Veille d'Arche lit ces fichiers : le navigateur n'a pas le droit d'appeler adsb.lol directement. Il prépare aussi l'alerte (ordre Arche 2026-11-16-7), sans jamais rien envoyer seul : voir « L'alerte » plus bas.
 - Dépôt **public**, créé par Hive le 03/11/2026 : Arche lit le relevé sans clé, et les Actions y sont gratuites. Rien de personnel, jamais.
 - Branche de travail : `main`. Ce dépôt n'est relié à aucun site Netlify : pas de PUBLIE, pas de crédits en jeu.
-- La mémoire de ce dépôt vit dans `projet/` d'Arche (`Hive-67/Arche`, branche `chantier`) : il n'a pas de dossier `projet/`. Hors système : seul ce `CLAUDE.md` fait foi (`profil.md` de LaRuche, les dépôts). Ses ordres vont dans `ordres/` ici.
+- La mémoire de ce dépôt vit dans `projet/` d'Arche (`Hive-67/Arche`, branche `chantier`) : il n'a pas de dossier `projet/`. Hors système : seul cet `AGENTS.md` fait foi (`profil.md` de LaRuche, les dépôts). Ses ordres vont dans `ordres/` ici.
 - Le workflow `.github/workflows/releve.yml` ne peut être écrit que par Hive lui-même : GitHub refuse les fichiers de workflow aux outils connectés. Pour le changer, lui donner le texte complet à coller.
 
 ## Règles propres au projet
