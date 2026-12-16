@@ -1,7 +1,7 @@
 {
  "maj": "2026-12-16T16:00:10Z",
- "statut": "partiel",
- "erreur": null,
+ "statut": "erreur",
+ "erreur": "40 requêtes sur 67 en échec. Exemple : C500 : <urlopen error _ssl.c:1063: The handshake operation timed out>",
  "total": 494,
  "regions": {
   "europe": 83,
@@ -71,6 +71,7 @@
   "lien": "https://adsb.lol",
   "licence": "ODbL"
  },
+ "derniere_tentative": "2026-12-16T23:04:07Z",
  "avions": [
   {"type":"CL35","modele":"Bombardier","altitude":6850,"region":"europe","lat":51.9,"lon":0.1},
   {"type":"CL35","modele":"Bombardier","altitude":45000,"region":"europe","lat":41.6,"lon":2.7},
