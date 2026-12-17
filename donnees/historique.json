@@ -1,5 +1,4 @@
 [
-  {"t":"2026-11-17T08:53:28Z","total":168,"europe":109,"amerique_du_nord":27,"reste_du_monde":32,"complet":true,"anonymes":0,"militaires":96},
   {"t":"2026-11-17T18:16:54Z","total":874,"europe":100,"amerique_du_nord":744,"reste_du_monde":30,"complet":true,"anonymes":12,"militaires":349},
   {"t":"2026-11-18T01:10:42Z","total":509,"europe":13,"amerique_du_nord":479,"reste_du_monde":17,"complet":true,"anonymes":9,"militaires":184},
   {"t":"2026-11-18T08:34:20Z","total":192,"europe":110,"amerique_du_nord":51,"reste_du_monde":31,"complet":true,"anonymes":0,"militaires":97},
@@ -71,5 +70,6 @@
   {"t":"2026-12-15T11:28:34Z","total":244,"europe":136,"amerique_du_nord":72,"reste_du_monde":36,"complet":true,"anonymes":0,"militaires":112},
   {"t":"2026-12-16T05:11:32Z","total":165,"europe":16,"amerique_du_nord":113,"reste_du_monde":36,"complet":true,"anonymes":2,"militaires":71},
   {"t":"2026-12-16T16:00:10Z","total":494,"europe":83,"amerique_du_nord":393,"reste_du_monde":18,"complet":false},
-  {"t":"2026-12-17T03:16:03Z","total":181,"europe":5,"amerique_du_nord":158,"reste_du_monde":18,"complet":false}
+  {"t":"2026-12-17T03:16:03Z","total":181,"europe":5,"amerique_du_nord":158,"reste_du_monde":18,"complet":false},
+  {"t":"2026-12-17T10:20:40Z","total":215,"europe":153,"amerique_du_nord":25,"reste_du_monde":37,"complet":true}
 ]
