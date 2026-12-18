@@ -1,7 +1,7 @@
 {
  "maj": "2026-12-18T12:11:14Z",
  "statut": "erreur",
- "erreur": "35 requêtes sur 67 en échec. Exemple : C25B : passe trop longue",
+ "erreur": "42 requêtes sur 67 en échec. Exemple : FA20 : <urlopen error _ssl.c:1063: The handshake operation timed out>",
  "total": 316,
  "regions": {
   "europe": 154,
@@ -49,7 +49,7 @@
   "lien": "https://adsb.lol",
   "licence": "ODbL"
  },
- "derniere_tentative": "2026-12-18T17:43:42Z",
+ "derniere_tentative": "2026-12-18T21:19:16Z",
  "avions": [
   {"type":"CL30","modele":"Bombardier","altitude":40000,"region":"europe","lat":39.0,"lon":-3.9},
   {"type":"CL35","modele":"Bombardier","altitude":39975,"region":"europe","lat":52.7,"lon":-6.7},
