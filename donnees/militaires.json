@@ -1,24 +1,27 @@
 {
- "maj": "2026-12-25T01:52:56Z",
+ "maj": "2026-12-25T08:42:41Z",
  "statut": "ok",
- "total": 11,
+ "total": 19,
  "regions": {
-  "europe": 2,
-  "amerique_du_nord": 3,
-  "reste_du_monde": 6
+  "europe": 8,
+  "amerique_du_nord": 0,
+  "reste_du_monde": 11
  },
  "types": {
-  "A21N": 1,
+  "B762": 3,
+  "C295": 3,
+  "C17": 2,
+  "A119": 1,
+  "A169": 1,
   "A332": 1,
-  "B734": 1,
-  "B762": 1,
-  "C17": 1,
-  "E3TF": 1,
-  "EC45": 1,
-  "H60": 1,
-  "KC2": 1,
-  "P8": 1,
-  "US2": 1
+  "A345": 1,
+  "ANKA": 1,
+  "B738": 1,
+  "C130": 1,
+  "CL60": 1,
+  "F900": 1,
+  "IL96": 1,
+  "M28": 1
  },
  "note": "Seulement les avions militaires qui émettent : beaucoup coupent leur transpondeur en opération, et presque aucun drone n'apparaît.",
  "source": {
@@ -27,16 +30,24 @@
   "licence": "ODbL"
  },
  "avions": [
-  {"type":"B734","modele":"B734","altitude":37000,"region":"europe","lat":41.3,"lon":43.1},
-  {"type":"C17","modele":"C17","altitude":32000,"region":"europe","lat":49.5,"lon":15.1},
-  {"type":"E3TF","modele":"E3TF","altitude":24100,"region":"amerique_du_nord","lat":26.5,"lon":-79.8},
-  {"type":"EC45","modele":"EC45","altitude":325,"region":"amerique_du_nord","lat":14.6,"lon":-61.0},
-  {"type":"H60","modele":"H60","altitude":125,"region":"amerique_du_nord","lat":27.8,"lon":-82.8},
-  {"type":"A21N","modele":"A21N","altitude":27900,"region":"reste_du_monde","lat":33.3,"lon":111.5},
-  {"type":"A332","modele":"A332","altitude":22000,"region":"reste_du_monde","lat":24.7,"lon":55.1},
-  {"type":"B762","modele":"B762","altitude":25500,"region":"reste_du_monde","lat":24.9,"lon":55.3},
-  {"type":"KC2","modele":"KC2","altitude":1450,"region":"reste_du_monde","lat":35.9,"lon":139.4},
-  {"type":"P8","modele":"P8","altitude":24000,"region":"reste_du_monde","lat":25.1,"lon":54.5},
-  {"type":"US2","modele":"US2","altitude":18300,"region":"reste_du_monde","lat":33.1,"lon":131.4}
+  {"type":"A119","modele":"A119","altitude":700,"region":"europe","lat":41.9,"lon":12.6},
+  {"type":"A169","modele":"A169","altitude":275,"region":"europe","lat":40.8,"lon":14.0},
+  {"type":"ANKA","modele":"ANKA","altitude":3200,"region":"europe","lat":40.1,"lon":32.5},
+  {"type":"C17","modele":"C17","altitude":28975,"region":"europe","lat":48.0,"lon":18.5},
+  {"type":"C295","modele":"C295","altitude":4875,"region":"europe","lat":43.4,"lon":21.5},
+  {"type":"CL60","modele":"CL60","altitude":37150,"region":"europe","lat":39.1,"lon":16.0},
+  {"type":"F900","modele":"F900","altitude":36000,"region":"europe","lat":41.6,"lon":21.3},
+  {"type":"IL96","modele":"IL96","altitude":12825,"region":"europe","lat":56.0,"lon":37.4},
+  {"type":"A332","modele":"A332","altitude":26050,"region":"reste_du_monde","lat":32.7,"lon":33.1},
+  {"type":"A345","modele":"A345","altitude":10075,"region":"reste_du_monde","lat":12.8,"lon":100.4},
+  {"type":"B738","modele":"B738","altitude":36000,"region":"reste_du_monde","lat":23.0,"lon":57.2},
+  {"type":"B762","modele":"B762","altitude":25500,"region":"reste_du_monde","lat":24.6,"lon":55.7},
+  {"type":"B762","modele":"B762","altitude":25500,"region":"reste_du_monde","lat":25.2,"lon":55.7},
+  {"type":"B762","modele":"B762","altitude":27500,"region":"reste_du_monde","lat":25.4,"lon":55.8},
+  {"type":"C130","modele":"C130","altitude":11950,"region":"reste_du_monde","lat":14.7,"lon":100.5},
+  {"type":"C17","modele":"C17","altitude":33025,"region":"reste_du_monde","lat":15.3,"lon":79.8},
+  {"type":"C295","modele":"C295","altitude":18000,"region":"reste_du_monde","lat":32.7,"lon":32.6},
+  {"type":"C295","modele":"C295","altitude":19000,"region":"reste_du_monde","lat":19.5,"lon":74.7},
+  {"type":"M28","modele":"M28","altitude":8425,"region":"reste_du_monde","lat":28.0,"lon":83.0}
  ]
 }
